@@ -17,8 +17,13 @@ pip install torch torchvision opencv-python open3d scikit-learn scipy matplotlib
 
 ## Pre-trained Weights
 
-Pre-trained model weights are available at:
-- [Google Drive link to be added]
+Pre-trained model weights are available for download:
+- **Baidu Netdisk**: https://pan.baidu.com/s/1285iw3UL7PI0_TW1npv1dw?pwd=8m4s
+  - Extracted code: 8m4s
+
+Models included:
+- `deeplabv3plus_rgbd_geom_merged_pole_20260419_110006.pth`
+- `depth_unet_aspp_geom_merged_pole_20260419_115321.pth`
 
 ## Citation
 
